@@ -24,6 +24,10 @@ disableKinds = ["taxonomy", "term"]
     name = "Publications"
     url = "/publications/"
     weight = 4
+  [[menu.main]]
+    name = "Writings"
+    url = "/writing/"
+    weight = 5
 
 [markup]
   [markup.highlight]

@@ -1,11 +1,7 @@
 ---
-title: "Writing"
+title: "Writings"
 description: "Essays and writing in progress."
 ---
 
-Writing gives ideas room to develop beyond the boundaries of a project or a reading list. Here I’ll share essays, short reflections, and other work in progress.
-
-I write about a variety of topics; this page collects those pieces.
-
-There is nothing here yet. The first piece will appear when it is ready.
+I write sometimes on things which I find curious. They can be inconsequential, trivial and ordinary.
 
