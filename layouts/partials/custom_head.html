@@ -1,3 +1,18 @@
 <!-- A partial to be overwritten by the user.
   Simply place a custom_head.html into
   your local /layouts/partials-directory -->
+{{ if eq .Section "writing" }}
+<style>
+  body { max-width: 900px; font-size: 1.08em; }
+  main { line-height: 1.7; }
+  ul.blog-posts li { align-items: center; gap: 16px; margin: 24px 0; }
+  .writing-thumbnail { display: block; flex: 0 0 240px; }
+  .writing-thumbnail img { display: block; width: 240px; height: 135px; object-fit: cover; }
+  @media (max-width: 560px) {
+    body { padding: 16px; }
+    ul.blog-posts li { align-items: flex-start; }
+    .writing-thumbnail { flex-basis: 120px; }
+    .writing-thumbnail img { width: 120px; height: 90px; }
+  }
+</style>
+{{ end }}

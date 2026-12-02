@@ -7,7 +7,7 @@
   <li>
     {{ $page := . }}
     {{ with .Params.thumbnail }}
-    <a href="{{ $page.RelPermalink }}" aria-label="Read {{ $page.Title }}"><img src="{{ . | safeURL }}" alt="" style="width: 112px; height: auto; margin-right: 12px"></a>
+    <a class="writing-thumbnail" href="{{ $page.RelPermalink }}" aria-label="Read {{ $page.Title }}"><img src="{{ . | safeURL }}" alt=""></a>
     {{ end }}
     {{ if not .Date.IsZero }}
     <span><time datetime='{{ .Date.Format "2006-01-02" }}'>{{ .Date.Format (default "02 Jan, 2006" .Site.Params.dateFormat) }}</time></span>
