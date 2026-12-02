@@ -23,7 +23,7 @@ Niko finds the first man, Florian. Unlike Niko, who is consumed by revenge, Flor
 
 Their reunion is a remarkable scene. Florian is clearly carrying trauma from the past and trying to move on. When he speaks with Niko, his soft, careful voice sometimes gives way to the raw, angry voice of someone who feels betrayed. It is as if Florian and Bernie—the two selves he has become—are in constant conflict, with Bernie trying to find a way forward (“I wouldn’t do that!”). Niko realizes Florian did not betray them and leaves. He later does a few jobs for Florian as part of the story.
 
-![Niko Bellic confronts Florian Cravic in GTA IV](https://preview.redd.it/i-feel-like-the-scene-where-niko-confronts-florian-cravic-v0-xxbd4p2nvmnc1.jpeg?auto=webp&crop=smart&s=d4dc71a1b58be6b1af937e35d101fff06b53b8a6&width=640)
+![Niko Bellic confronts Florian Cravic in GTA IV](https://preview.redd.it/i-feel-like-the-scene-where-niko-confronts-florian-cravic-v0-xxbd4p2nvmnc1.jpeg?width=1080&crop=smart&auto=webp&s=0e85442a2e815d0ff185f7edec80126a9441a522)
 
 Image shared by [u/Lord_Master_Dorito](https://www.reddit.com/user/Lord_Master_Dorito/) in [this r/GTA post](https://www.reddit.com/r/GTA/comments/1bbuvda/i_feel_like_the_scene_where_niko_confronts/).
 
